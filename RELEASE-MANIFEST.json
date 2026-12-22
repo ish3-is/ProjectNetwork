@@ -44,8 +44,8 @@
     },
     {
       "path": "docs/UPDATING.md",
-      "bytes": 3178,
-      "sha256": "ee1ddb09a3e5abe2d7ce3c6a848cb2c1f13e377956aa03cbd4f7e32371f088bb"
+      "bytes": 3830,
+      "sha256": "209637cd06e819734db6d2d6ae111a2e633db510fd3a3f6ff50b31d474a8170f"
     },
     {
       "path": "index.html",
@@ -54,8 +54,8 @@
     },
     {
       "path": "NEXUS-Public-Release-Security-Check.md",
-      "bytes": 6843,
-      "sha256": "8ceb7d73ee822e22c275677bc67acf0d59319ae55ae698c49ea8b943aa0e474e"
+      "bytes": 6942,
+      "sha256": "d9670412f71ab1397bab8b85fbd41497276d9e26ae02711127c0e2a8c44449d8"
     },
     {
       "path": "noc-platform/README.md",
@@ -309,38 +309,43 @@
     },
     {
       "path": "public/reports/security-results.json",
-      "bytes": 3241,
-      "sha256": "2fdec9be28cee080128aef26e7c4ed25293ba2a9a6c5e0469dbdd51ef54328fc"
+      "bytes": 4882,
+      "sha256": "54d3494451cc990e44cc2ae2018565629037edfad23d2552ab1e691adfaed7b8"
     },
     {
       "path": "public/screenshots/noc-preview.png",
-      "bytes": 377417,
-      "sha256": "286fd170b995837f7823dd91c6cd2754f412d71827f84345668e89f666e5541c"
+      "bytes": 324453,
+      "sha256": "512dc07c427b0fa7c9a0b06ecf6f955dfb8c58c8f834f33cba5e41694456be61"
+    },
+    {
+      "path": "public/screenshots/portfolio.png",
+      "bytes": 100776,
+      "sha256": "afbf925c87635d3c35b0370adfa6e45532cd50a797afa3c221946d0b8d46936d"
     },
     {
       "path": "public/screenshots/security.png",
-      "bytes": 149565,
-      "sha256": "bea09d60d66d5732b9aaa2997f601cdd9d52d5d22b220f9487dd245f0136c445"
+      "bytes": 143863,
+      "sha256": "d430db25cff729a12f3f80ee0b7fe0a5d5b60f3b4077e2598be32ce52ee7ba7b"
     },
     {
       "path": "public/screenshots/topology.png",
-      "bytes": 227036,
-      "sha256": "971b8f852d2a6e54f0aee8bb60d1bc6f5f0d9c0fe910f9826890a27fcfc84efe"
+      "bytes": 165487,
+      "sha256": "71913c86ef3e0fec53cb8c74cabefa26162df96426f480d1581877d769dc375d"
     },
     {
       "path": "README.ar.md",
-      "bytes": 5173,
-      "sha256": "7417375329a251ab4e7d30e7a6b27648fcf8b8e8156b59082e62803a4ac3b718"
+      "bytes": 5622,
+      "sha256": "0a9f443c0a966a50989b831aa027d5f8f3369171b6232622fe481c378b74bbe2"
     },
     {
       "path": "README.md",
-      "bytes": 6230,
-      "sha256": "57485a331cc8b4db06de1c2c916bec310bb18e36d7ef3d1e1bc2ffb9b3831118"
+      "bytes": 6616,
+      "sha256": "cd36ef6e56852618d94a049b8ad56f354831d3be072d0b03cec98c281acb85d4"
     },
     {
       "path": "RELEASE-NOTES.md",
-      "bytes": 2358,
-      "sha256": "4113ad62dca935cfe7a77a186cc2c64005c937595352b5a3ef1f24a48ac716a2"
+      "bytes": 2665,
+      "sha256": "cd7bcb3e8617ca20c0bb76d07ae7570a38f5b2d070b26320b7ade5e020b716b8"
     },
     {
       "path": "reports/CONFLICT-REGISTER.md",
@@ -353,19 +358,34 @@
       "sha256": "481b48517130452463dfd773adbe79868bb2cc62f1bdb5224366e2f7cb1ef61a"
     },
     {
+      "path": "reports/POST-DEPLOYMENT.md",
+      "bytes": 5767,
+      "sha256": "8c814b8d406ab3a3220564fc844ea9668e27e9c87ee43af01af342da117dbfe1"
+    },
+    {
       "path": "reports/QA.md",
-      "bytes": 3233,
-      "sha256": "1242d84c78e3e345b4be177e9da8b1aee946cb3d3dd79c4d3b41a935435b4512"
+      "bytes": 3445,
+      "sha256": "6cff8faa27a963b6243289b70b8c462369adaf56bdf56c26cab5a41b8237dfd7"
     },
     {
       "path": "reports/REMOTE-INSPECTION.md",
-      "bytes": 2141,
-      "sha256": "f9a252c7467975e645eade30a263cc5aca4ef3b39d6ad81712b57fcb6d9501ba"
+      "bytes": 2737,
+      "sha256": "26f7feeda34f478f840c8f6c588862870a5c1d1a5740609528a7d46fd3d24a44"
+    },
+    {
+      "path": "scripts/archive.py",
+      "bytes": 1275,
+      "sha256": "01095b1971d10d05a6a0b531c758c83e84dd67ee70577252ba84f70e45faecb6"
     },
     {
       "path": "scripts/dependency-notices.mjs",
       "bytes": 1089,
       "sha256": "bfe259e76635a799272c9ed25cfc65f805b3e4fdb00f4ed53f78ca0b3f941043"
+    },
+    {
+      "path": "scripts/deployed-assets.mjs",
+      "bytes": 1728,
+      "sha256": "ef042b3583c8c6dbf76a8999beec61d65357c48f5c61c2c6ef77101d075681b2"
     },
     {
       "path": "scripts/document-pdfs.mjs",
@@ -439,8 +459,8 @@
     },
     {
       "path": "tests/capture.mjs",
-      "bytes": 1337,
-      "sha256": "b20198f0f96b928bab6daa55573a304a123a2fa3d5a84809263a80056e1fb878"
+      "bytes": 1638,
+      "sha256": "7e4461f437c76f3fa09a73745f2b97107c529e8afb06a4e7275c9870c9ec47b2"
     },
     {
       "path": "tests/deployed-smoke.mjs",
@@ -461,6 +481,11 @@
       "path": "tests/responsive.mjs",
       "bytes": 2406,
       "sha256": "561a36b85789f77af4a2b2512d6a914febac94376597ebd2e7d4d84ce2462a08"
+    },
+    {
+      "path": "tests/scenarios.mjs",
+      "bytes": 1696,
+      "sha256": "4a196684eee52d40eeffe76443743714234aa759565c8697670cfa0c6d0e5365"
     },
     {
       "path": "THIRD-PARTY-NOTICES.md",

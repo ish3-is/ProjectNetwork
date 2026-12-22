@@ -22,3 +22,7 @@ The remote changed during preparation, without a push or Pages activation by thi
 - The candidate uses `/ProjectNetwork/` and deploys `dist` through Actions. After approval, configure Pages to use GitHub Actions and verify the actual HTTPS deployment.
 - No GitHub Release exists at inspection. Gitleaks scanned the observed one-commit history with zero findings.
 - Approval is requested for the reviewed update and official v1.0.0 release, not to overwrite the existing history.
+
+## Approved publication follow-up
+
+The owner explicitly approved publication. Normal fast-forward pushes retained the initial commit. Pages was changed from `legacy` branch publishing to `workflow`. Revision `5c4f919` passed verification and deployment in run `51153132793`; the actual HTTPS site passed browser acceptance with no source-path 404s. See [post-deployment results](POST-DEPLOYMENT.md). The first approved workflow run exposed an IndexedDB incident-save race; the subsequent fix awaits transaction completion before closing the dialog and passed both CI and deployed browser tests.

@@ -4,7 +4,11 @@
 
 [English](README.md) · [الدليل الهندسي](public/docs/engineering-AR.pdf) · [العرض](public/docs/presentation-AR.pdf) · [المراجعة الأمنية](NEXUS-Public-Release-Security-Check.md)
 
-**الحالة:** مرشح إصدار v1.0.0 بانتظار اعتماد المالك للنشر. الرابط المستهدف [ish3-is.github.io/ProjectNetwork](https://ish3-is.github.io/ProjectNetwork/) وليس إثباتاً على نشر ناجح. لا يُغلق النشر قبل اختبار الرابط الفعلي.
+**الموقع المباشر:** [ish3-is.github.io/ProjectNetwork](https://ish3-is.github.io/ProjectNetwork/) · [جرّب منصة NOC](https://ish3-is.github.io/ProjectNetwork/noc/) · [الإصدار v1.0.0](https://github.com/ish3-is/ProjectNetwork/releases/tag/v1.0.0).
+
+اعتمد المالك النشر العام. راجع [نتائج الاختبارات بعد النشر والقيود المتبقية](reports/POST-DEPLOYMENT.md). المشروع نموذج هندسي تدريبي مستقل، وبيانات NOC محاكاة، وتكامل PRTG ضمن التطوير المستقبلي.
+
+![واجهة الموقع الملتقطة من الرابط المنشور](public/screenshots/portfolio.png)
 
 ## نطاق المشروع
 
@@ -47,7 +51,7 @@ npm run build
 npm run test:e2e
 ```
 
-يحتاج الاختبار الأخير خادم المعاينة. ينفذ Actions الفحوص ثم ينشر `main` فقط. التحديث المراجَع والإصدار الرسمي بانتظار اعتماد المالك. ظهرت أثناء التجهيز نسخة عامة سابقة فشلت باختبار المتصفح؛ راجع [فحص المستودع](reports/REMOTE-INSPECTION.md). [دليل التحديث](docs/UPDATING.md) و[نتائج الجودة](reports/QA.md).
+يحتاج الاختبار الأخير خادم المعاينة أو ضبط `NEXUS_TEST_URL` على الموقع المنشور. ينفذ Actions الفحوص ثم ينشر بناء `dist` من `main` تحت `/ProjectNetwork/`. حُفظ السجل السابق دون Force Push؛ راجع [فحص المستودع](reports/REMOTE-INSPECTION.md) و[نتائج الموقع المنشور](reports/POST-DEPLOYMENT.md). [دليل التحديث](docs/UPDATING.md) و[نتائج الجودة](reports/QA.md).
 
 ## المحتوى المستبعد
 
@@ -55,4 +59,4 @@ npm run test:e2e
 
 لا ترخيص مفتوحاً لكود المشروع قبل مراجعة الملكية واعتماده. تراخيص التبعيات والخطوط سارية. المشروع تدريبي مستقل ولا يمثل شبكة الجامعة الإنتاجية أو اعتماداً مؤسسياً.
 
-**إعداد: مشعل الجذمي — محمد العسيري.**
+**إعداد: مشعل الجذمي — Meshal Al-Jathmi، ومحمد العسيري — Mohammed Al-Asiri.**

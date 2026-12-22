@@ -2,6 +2,8 @@
 
 Release candidate reviewed on 2026-12-22. All observations below concern the public software/document package unless explicitly labeled historical network evidence.
 
+This records the preparation-stage results. The owner subsequently approved publication: see [deployed acceptance](POST-DEPLOYMENT.md) for the current publication outcome and resolution of the initial failures.
+
 | Check | Result and scope |
 | --- | --- |
 | Clean dependency install | PASS with `npm ci` and Node.js 24.13.1. An initial Windows run encountered a native-module lock while preview was active; stopping only the owned preview and rerunning succeeded. |

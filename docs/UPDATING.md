@@ -25,3 +25,7 @@ The local preview script binds to loopback and is only a development convenience
 - `.github/workflows/pages.yml`: pinned actions and deployment policy.
 
 Archive only manifest-listed files; do not package `.git`, `.qa`, `dist`, `node_modules` or private tool directories. The source archive is designed to rebuild with `npm ci`.
+
+After the final changes, run `npm run manifest` and `python scripts/archive.py` (Python 3.9+). The archive command verifies every file hash and writes the source ZIP and SHA-256 checksum beside the public repository. Preserve LF line endings as specified by `.gitattributes`.
+
+For deployed acceptance, set `NEXUS_TEST_URL=https://ish3-is.github.io/ProjectNetwork/` in your shell and run `npm run test:e2e`, `npm run test:responsive` and `node tests/scenarios.mjs`. After a matching local build, `node scripts/deployed-assets.mjs` verifies every deployed file against that build. Test outputs remain in ignored `.qa/`; publish only reviewed summaries.

@@ -14,8 +14,20 @@ await page.locator("[data-id=language]").click();
 await page.evaluate(() => document.fonts.ready);
 await page.screenshot({ path: "public/screenshots/noc-preview.png" });
 for (const view of ["topology", "security"]) {
-  await page.goto(base + "noc/#" + view);
-  await page.locator("h1").waitFor();
+  await page.locator(`[data-id="${view}"]`).first().click();
+  await page
+    .getByRole("heading", {
+      level: 1,
+      name: view === "topology" ? "Network topology" : "Security center",
+      exact: true,
+    })
+    .waitFor();
+  await page.evaluate(
+    () =>
+      new Promise((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(resolve)),
+      ),
+  );
   await page.screenshot({ path: `public/screenshots/${view}.png` });
 }
 for (const w of [1440, 768, 390]) {

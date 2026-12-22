@@ -1,27 +1,12 @@
 {
   "version": "1.0.0",
-  "status": "candidate-awaiting-owner-approval",
-  "reviewedAt": "2026-12-22T12:15:28.974Z",
-  "scope": "Isolated public source and locally served production build. No live network or deployed Pages acceptance.",
-  "dependencyAudit": {
-    "info": 0,
-    "low": 0,
-    "moderate": 0,
-    "high": 0,
-    "critical": 0,
-    "total": 0
-  },
-  "gitleaks": {
-    "version": "8.30.1",
-    "findings": 0,
-    "scope": "Directory scan with dependency/local QA exclusions plus observed Git history through 36d1f0b",
-    "historyFindings": 0
-  },
-  "unitTests": {
-    "pass": 30,
-    "fail": 0
-  },
+  "status": "owner-approved-deployed-acceptance-passed",
+  "reviewedAt": "2026-12-22T19:54:46.242993+00:00",
+  "testedApplicationRevision": "5c4f9196eec3e63474af19581b8ec3d69d4e2458",
+  "workflowRun": "https://github.com/ish3-is/ProjectNetwork/actions/runs/51153132793",
+  "site": "https://ish3-is.github.io/ProjectNetwork/",
   "browser": {
+    "base": "https://ish3-is.github.io/ProjectNetwork/",
     "checks": [
       "Portfolio language/theme persistence, topology, growth, access policy and presentation",
       "Portfolio document, PDF, image and internal entry links return 200",
@@ -34,69 +19,168 @@
       "NOC overview RTL/LTR and light/dark at 1440, 768 and 390 pixels",
       "No browser console errors, HTTP failures or off-origin runtime requests"
     ],
-    "consoleErrors": [],
-    "httpFailures": [],
-    "requestCount": 280,
-    "runtimeNetwork": "Only the served project origin"
+    "errors": [],
+    "failed": [],
+    "requests": 295,
+    "network": "Only served project origin requested"
   },
   "responsive": {
     "combinations": 72,
-    "overflow": 0,
-    "languages": [
-      "ar",
-      "en"
+    "errors": []
+  },
+  "scenarios": {
+    "count": 18,
+    "results": [
+      {
+        "scenario": 0,
+        "name": "1\nNormal operations",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 1,
+        "name": "2\nBranch offline",
+        "tunnels": "2 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 2,
+        "name": "3\nIPsec tunnel down",
+        "tunnels": "2 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 3,
+        "name": "4\nOSPF neighbor lost",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 4,
+        "name": "5\nHigh latency",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 5,
+        "name": "6\nPacket loss",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 6,
+        "name": "7\nCPU pressure",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 7,
+        "name": "8\nServer unavailable",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 8,
+        "name": "9\nDNS failure",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 9,
+        "name": "10\nDHCP failure",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 10,
+        "name": "11\nRogue DHCP",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 11,
+        "name": "12\nPort security violation",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 12,
+        "name": "13\nBPDU Guard violation",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 13,
+        "name": "14\nICMP signature 2004",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 14,
+        "name": "15\nFinance egress denied",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 15,
+        "name": "16\nInbound session rejected",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 16,
+        "name": "17\nUnauthorized SSH",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      },
+      {
+        "scenario": 17,
+        "name": "18\nNetwork recovery",
+        "tunnels": "3 / 3",
+        "recovery": "PASS"
+      }
     ],
-    "themes": [
-      "dark",
-      "light"
-    ],
-    "width": 390
+    "errors": []
+  },
+  "deployedFiles": {
+    "count": 68,
+    "failures": [],
+    "sha256Match": true
+  },
+  "unitTests": {
+    "pass": 30,
+    "fail": 0,
+    "scope": "CI on tested application revision"
+  },
+  "dependencyAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "secretScanning": {
+    "deployedAssetsFindings": 0,
+    "gitHistoryFindings": 0,
+    "tool": "Gitleaks 8.30.1"
   },
   "pdf": {
     "files": 8,
     "pages": 50,
-    "findings": [],
-    "activeObjects": 0,
-    "attachments": 0
+    "findings": []
   },
   "preservation": {
     "originalFilesCompared": 81,
     "changed": 0
   },
-  "publication": {
-    "candidatePush": "NOT RUN; awaiting owner approval",
-    "candidateGithubActions": "NOT RUN",
-    "observedRemoteCommit": "36d1f0b9d1d87a64d8bbfa89757c92eec7eb9e1d",
-    "existingWorkflow": "FAILED at lint; built-in Pages deployment succeeded but site acceptance failed",
-    "existingSite": {
-      "observedAt": "2026-12-22T12:12:37.407Z",
-      "url": "https://ish3-is.github.io/ProjectNetwork/",
-      "status": 200,
-      "title": "NEXUS — Network Engineering",
-      "headings": [],
-      "errors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
-      "httpFailures": [
-        {
-          "url": "https://ish3-is.github.io/site/main.tsx",
-          "status": 404
-        },
-        {
-          "url": "https://ish3-is.github.io/n.svg",
-          "status": 404
-        }
-      ],
-      "acceptance": "FAILED"
-    },
-    "officialRelease": "NOT CREATED"
-  },
-  "limitations": [
-    "Software validation is not network acceptance.",
-    "PDF export uses the browser Save as PDF dialog.",
-    "User management is a local record-management demo, not authentication.",
-    "PRTG and live device collectors are not connected.",
-    "Secret scanning is not a guarantee."
-  ]
+  "limits": [
+    "Simulated training model; no university device connection.",
+    "PRTG is future work.",
+    "PDF uses browser Print / Save as PDF.",
+    "User records are not authentication.",
+    "No final network-device acceptance claimed.",
+    "Scoped scanning is not a guarantee."
+  ],
+  "finalReleaseValidation": "See FINAL-VALIDATION.json attached to the GitHub Release for final release revision."
 }

@@ -1,6 +1,6 @@
 # NEXUS public release security review
 
-**Disposition: prepared for owner review; publication requires explicit approval of the final manifest.** This is a scoped review, not a guarantee that no defect can exist.
+**Disposition: owner-approved public publication; deployed review passed.** See [post-deployment acceptance](reports/POST-DEPLOYMENT.md) and the final release validation attachment. The preparation findings below remain as an audit trail. This is a scoped review, not a guarantee that no defect can exist.
 
 ## Public disclosure boundary
 
@@ -47,11 +47,11 @@ New PDF text, metadata, links and attachments were reviewed separately. No priva
 - Read [QA results](reports/QA.md) and [machine-readable review results](public/reports/security-results.json).
 - Gitleaks and pattern scans do not prove semantic privacy or inspect every possible binary encoding.
 - The subsequently observed one-commit history was also scanned with Gitleaks: zero findings. Recheck the remote before publishing.
-- Candidate deployment and official release remain **NOT RUN** until owner approval. The existing public snapshot failed an actual browser smoke check with source-path 404s; its custom workflow failed at lint. Local production-build acceptance is not deployed-site acceptance.
+- The initial snapshot failed a browser smoke check with source-path 404s. After owner approval, Pages was switched to Actions and the actual deployed site passed acceptance. Downloaded deployed assets and the remotely fetched source were reviewed separately; no leaks were found. Final release creation follows deployed acceptance.
 - Network test claims remain historical/scoped. This review does not certify the laboratory for production.
 
 ## ملخص الاعتماد
 
 الحزمة المقترحة تحتوي الموقع والمنصة العامة والوثائق الجديدة المنقحة والأدلة التاريخية المحدودة والبيانات التجريبية وأسماء معدّي المشروع فقط. استُبعدت ملفات Packet Tracer والأسرار والإعدادات الخام والمستندات المؤسسية الأصلية والشعارات والخطوط غير المثبتة الترخيص وأسماء المشرفين.
 
-لم يجد Gitleaks أسراراً في ملفات الحزمة أو سجل الالتزام الموجود، وأظهر تدقيق التبعيات صفر تنبيهات بعد المعالجة. هذه نتيجة مراجعة محددة وليست ضماناً مطلقاً. ظهر أثناء التجهيز رفع سابق وتفعيل Pages من خارج إجراءات هذا الوكيل؛ النسخة الحالية على الرابط العام فشلت باختبار المتصفح. التحديث المراجَع لم يُرفع، ولم يُنشأ الإصدار الرسمي. يلزم اعتماد المالك لقائمة الملفات وبصماتها قبل رفع التحديث، ثم اختبار الرابط الفعلي بعده.
+لم يجد Gitleaks أسراراً في النطاق المفحوص من الحزمة والسجل والأصول المنشورة، وأظهر تدقيق التبعيات صفر تنبيهات. هذه نتيجة محددة وليست ضماناً مطلقاً. بعد اعتماد المالك، رُفع التحديث مع حفظ السجل السابق، وضُبط Pages عبر Actions، وصُححت مشكلة 404، واجتاز الرابط الفعلي اختبارات المتصفح. تفاصيل التحقق والقيود في تقرير ما بعد النشر، وتُرفق نتائج المراجعة النهائية بالإصدار الرسمي.

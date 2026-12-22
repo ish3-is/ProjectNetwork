@@ -20,4 +20,6 @@ The release excludes Packet Tracer binaries, raw configurations, secrets, local 
 
 See [QA results](reports/QA.md), [security review](NEXUS-Public-Release-Security-Check.md) and [manifest](RELEASE-MANIFEST.json). The browser application and automated tests are not network-device acceptance evidence.
 
-**Publication gate:** this file is prepared release text. Publish it only after the owner approves the reviewed package and the final Pages URL passes browser acceptance.
+The owner explicitly approved public publication. Release creation follows successful deployed-site acceptance, documented in [post-deployment results](reports/POST-DEPLOYMENT.md). The initial source-path 404 problem was corrected by deploying the Vite build through GitHub Actions. Incident updates now await IndexedDB completion before closing the save dialog.
+
+Prepared by **مشعل الجذمي — Meshal Al-Jathmi** and **محمد العسيري — Mohammed Al-Asiri**.

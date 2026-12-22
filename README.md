@@ -4,7 +4,11 @@ Multi-site network and security architecture laboratory, with an interactive eng
 
 [العربية](README.ar.md) · [Engineering handbook](public/docs/engineering.html) · [Public security review](NEXUS-Public-Release-Security-Check.md) · [Release notes](RELEASE-NOTES.md)
 
-**Release status:** v1.0.0 candidate, awaiting the repository owner's publication approval. The target website is [ish3-is.github.io/ProjectNetwork](https://ish3-is.github.io/ProjectNetwork/). This link is not a claim of successful deployment. Publication requires the deployed-site acceptance check.
+**Live website:** [ish3-is.github.io/ProjectNetwork](https://ish3-is.github.io/ProjectNetwork/) · [Try NEXUS NOC](https://ish3-is.github.io/ProjectNetwork/noc/) · [NEXUS v1.0.0](https://github.com/ish3-is/ProjectNetwork/releases/tag/v1.0.0)
+
+The owner approved this public release. See [post-deployment acceptance and remaining limits](reports/POST-DEPLOYMENT.md). This is an independent training model; all NOC monitoring is simulated and PRTG integration is future work.
+
+![NEXUS portfolio captured from the deployed website](public/screenshots/portfolio.png)
 
 ![NEXUS simulated operations center](public/screenshots/noc-preview.png)
 
@@ -76,7 +80,7 @@ npm run test:e2e
 
 On Linux, install the test browser with `npx playwright-core install --with-deps chromium`. On Windows the tests use installed Microsoft Edge. `NEXUS_TEST_URL` can target the deployed site for final acceptance. Browser tests use synthetic data and their own browser context.
 
-[GitHub Actions](.github/workflows/pages.yml) checks installation, formatting, types, unit tests, disclosure rules, dependency advisories, Gitleaks and production-browser behavior before deploying `main`. The reviewed update and official release remain owner-gated. An earlier public snapshot appeared during preparation and failed browser acceptance; see [remote inspection](reports/REMOTE-INSPECTION.md). No force-push is used. See [publication/update instructions](docs/UPDATING.md).
+[GitHub Actions](.github/workflows/pages.yml) checks installation, formatting, types, unit tests, disclosure rules, dependency advisories, Gitleaks and production-browser behavior before deploying `main`. Pages uses the built `dist` artifact under `/ProjectNetwork/`. The earlier source-path 404 failure and its correction are recorded in [remote inspection](reports/REMOTE-INSPECTION.md) and [deployed acceptance](reports/POST-DEPLOYMENT.md). Existing history is preserved; no force-push was used. See [publication/update instructions](docs/UPDATING.md).
 
 ## Disclosure and ownership
 
@@ -84,4 +88,4 @@ No `.pkt`, Cisco image, raw configuration, credential, local database, original 
 
 No open-source license is assigned to project code pending ownership approval. Third-party licenses remain applicable; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This independent training portfolio does not represent the university's production network or institutional endorsement.
 
-Prepared by **Meshal Al-Jathmi** and **Mohammed Al-Asiri**.
+Prepared by **مشعل الجذمي — Meshal Al-Jathmi** and **محمد العسيري — Mohammed Al-Asiri**.
