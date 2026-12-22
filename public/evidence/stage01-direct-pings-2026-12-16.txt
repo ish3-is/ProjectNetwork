@@ -1,0 +1,39 @@
+Archived at 2026-12-16 05:33:36 UTC from user-pasted Packet Tracer CLI output.
+No device clock timestamp was present in the source. No secrets are included.
+
+FAR-R1>ping 10.20.255.2
+Sending 5, 100-byte ICMP Echos to 10.20.255.2, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 13/17/25 ms
+
+FAR-R1>ping 10.20.255.6
+Sending 5, 100-byte ICMP Echos to 10.20.255.6, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 2/17/35 ms
+
+FAR-R1>ping 10.20.255.10
+Sending 5, 100-byte ICMP Echos to 10.20.255.10, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 9/19/34 ms
+
+FAR-R1>ping 10.20.255.14
+Sending 5, 100-byte ICMP Echos to 10.20.255.14, timeout is 2 seconds:
+.!!!!
+Success rate is 80 percent (4/5), round-trip min/avg/max = 0/0/0 ms
+
+FAR-EDGE#ping 203.0.113.1
+Sending 5, 100-byte ICMP Echos to 203.0.113.1, timeout is 2 seconds:
+.!!!!
+Success rate is 80 percent (4/5), round-trip min/avg/max = 0/0/0 ms
+
+Repeat results archived at 2026-12-16 05:34:27 UTC from user-pasted Packet Tracer CLI output.
+
+FAR-R1>ping 10.20.255.14
+Sending 5, 100-byte ICMP Echos to 10.20.255.14, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 0/2/12 ms
+
+FAR-EDGE#ping 203.0.113.1
+Sending 5, 100-byte ICMP Echos to 203.0.113.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 0/0/0 ms

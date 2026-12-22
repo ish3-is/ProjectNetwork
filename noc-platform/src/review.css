@@ -1,0 +1,196 @@
+.sourceLink {
+  color: var(--teal);
+  text-decoration: none;
+}
+.figures,
+.portGrid,
+.boundary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+.figures > div,
+.portGrid button,
+.boundary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  align-items: flex-start;
+  padding: 20px;
+  min-width: 0;
+  white-space: normal;
+}
+.figures > div + div,
+.boundary > div + div {
+  border-inline-start: 1px solid var(--edge);
+}
+.figures strong,
+.portGrid span {
+  font-size: 25px;
+  font-weight: 620;
+}
+.portGrid,
+.boundary {
+  margin: 18px 20px;
+  gap: 12px;
+}
+.portGrid button {
+  background: var(--bg);
+  gap: 10px;
+}
+.portGrid button.active {
+  border-color: var(--teal);
+}
+.portGrid .bar {
+  width: 100%;
+  margin: 4px 0;
+}
+.boundary {
+  background: var(--bg);
+}
+.auditState {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  white-space: normal;
+  font-weight: 560;
+}
+.auditState:before {
+  content: "";
+  background: currentColor;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex: none;
+}
+.a0 {
+  color: var(--good);
+}
+.a1 {
+  color: var(--blue);
+}
+.a2 {
+  color: var(--muted);
+}
+.a3 {
+  color: var(--teal);
+}
+.a4 {
+  color: var(--warn);
+}
+.traceList details {
+  border-top: 1px solid var(--edge);
+}
+.traceList summary {
+  cursor: pointer;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 64px 1.15fr 1fr 176px 20px;
+  align-items: center;
+  padding: 15px 20px;
+  gap: 12px;
+}
+.traceList summary:after {
+  content: "+";
+  font-size: 18px;
+  color: var(--muted);
+}
+.traceList details[open] summary:after {
+  content: "−";
+}
+.traceList details[open],
+.traceList summary:hover {
+  background: var(--raised);
+}
+.traceList summary bdi,
+.reviewTable a {
+  color: var(--teal);
+}
+.reviewTable a {
+  text-decoration: none;
+  font-size: 13px;
+}
+.reviewTable a:hover {
+  text-decoration: underline;
+}
+.paperlink {
+  padding: 6px 9px;
+  border: 1px solid var(--edge);
+  border-radius: 5px;
+}
+.auditDetail {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 28px;
+  padding: 10px 28px 22px;
+  line-height: 1.7;
+}
+.auditDetail p {
+  margin: 10px 0;
+}
+.references {
+  display: grid;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+.references a svg {
+  vertical-align: middle;
+}
+.reviewTable td {
+  white-space: normal;
+  min-width: 120px;
+  line-height: 1.6;
+  max-width: 420px;
+  overflow-wrap: anywhere;
+}
+.reviewTable td:last-child {
+  min-width: 168px;
+}
+.reviewTable .tools {
+  padding-top: 6px;
+}
+.reviewTable .tools > .row {
+  margin-inline-start: auto;
+}
+.boundary .dev {
+  color: var(--teal);
+}
+@media (max-width: 1100px) {
+  .traceList summary {
+    grid-template-columns: 50px 1fr 156px 16px;
+  }
+  .traceList summary small {
+    display: none;
+  }
+}
+@media (max-width: 660px) {
+  .auditDetail {
+    grid-template-columns: 1fr;
+    padding: 14px;
+  }
+  .traceList summary {
+    padding: 12px;
+    grid-template-columns: 44px 1fr 18px;
+  }
+  .traceList .auditState {
+    grid-column: 2;
+  }
+  .traceList summary:after {
+    grid-row: 1;
+    grid-column: 3;
+  }
+  .reviewTable .tools > .row {
+    margin: 0;
+  }
+  .reviewTable .tabs button {
+    padding: 7px;
+  }
+  .figures > div {
+    padding: 13px;
+  }
+}
+
+td input[type="checkbox"] {
+  min-width: 16px;
+  min-height: 16px;
+}

@@ -1,0 +1,45 @@
+{
+  "name": "nexus-public-release",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "lint": "prettier --check site noc-platform/src scripts tests *.json *.ts *.html noc/*.html .github/workflows/*.yml",
+    "format": "prettier --write site noc-platform/src scripts tests *.json *.ts *.html noc/*.html .github/workflows/*.yml",
+    "test": "node --experimental-strip-types --test noc-platform/tests/*.test.mjs tests/*.test.mjs",
+    "test:e2e": "node tests/browser.mjs",
+    "security": "node scripts/security.mjs",
+    "manifest": "node scripts/manifest.mjs",
+    "docs": "node --experimental-strip-types scripts/documents.mjs",
+    "docs:pdf": "node scripts/document-pdfs.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/noto-sans-arabic": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "exceljs": "^4.4.0",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.94.0",
+    "papaparse": "^5.7.2",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "exceljs": {
+      "unzipper": "0.12.5",
+      "uuid": "11.1.1"
+    }
+  }
+}

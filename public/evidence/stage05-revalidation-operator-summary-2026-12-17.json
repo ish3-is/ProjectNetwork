@@ -1,0 +1,5 @@
+{
+  "disclosure": "Public editorial summary; not raw command output",
+  "scope": "Historical laboratory only; final model not accepted",
+  "summary": "Eleven successful SSH checks were operator-reported. Complete final VTY scope and negative tests remain unverified."
+}

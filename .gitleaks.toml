@@ -1,0 +1,6 @@
+title = "NEXUS public release"
+[extend]
+useDefault = true
+[[allowlists]]
+description = "Installed dependencies and local QA work are not release source"
+paths = ['''(^|/)node_modules/''', '''(^|/)\.qa/''', '''(^|/)\.git/''', '''(^|/)\.taste-skill/''']

@@ -1,0 +1,171 @@
+{
+  "sites": [
+    {
+      "code": "FAR",
+      "name": "Al-Fara'a Headquarters",
+      "block": "10.20.10.0/24",
+      "operations": 18,
+      "finance": 11
+    },
+    {
+      "code": "QRQ",
+      "name": "Quraiqir",
+      "block": "10.20.20.0/24",
+      "operations": 14,
+      "finance": 6
+    },
+    {
+      "code": "MHL",
+      "name": "Al-Mahalah",
+      "block": "10.20.30.0/24",
+      "operations": 10,
+      "finance": 5
+    },
+    {
+      "code": "MHY",
+      "name": "Muhayil",
+      "block": "10.20.40.0/24",
+      "operations": 7,
+      "finance": 4
+    }
+  ],
+  "future_branch": "10.20.50.0/24",
+  "growth_percent": 25,
+  "plans": [
+    {
+      "device": "FAR-SW1",
+      "ranges": [
+        {
+          "ports": "Fa0/1-10",
+          "vlan": 10,
+          "count": 10
+        },
+        {
+          "ports": "Fa0/11-20",
+          "vlan": 20,
+          "count": 10
+        },
+        {
+          "ports": "Fa0/21-23",
+          "vlan": 50,
+          "count": 3
+        },
+        {
+          "ports": "Fa0/24",
+          "vlan": 99,
+          "count": 1
+        }
+      ],
+      "trunks": [
+        "Gi0/1 to FAR-R1",
+        "Gi0/2 to FAR-SW2"
+      ]
+    },
+    {
+      "device": "FAR-SW2",
+      "ranges": [
+        {
+          "ports": "Fa0/1-13",
+          "vlan": 10,
+          "count": 13
+        },
+        {
+          "ports": "Fa0/14-17",
+          "vlan": 20,
+          "count": 4
+        },
+        {
+          "ports": "Fa0/18-24",
+          "vlan": 999,
+          "count": 7
+        }
+      ],
+      "trunks": [
+        "Gi0/1 to FAR-SW1"
+      ]
+    },
+    {
+      "device": "QRQ-SW1",
+      "ranges": [
+        {
+          "ports": "Fa0/1-18",
+          "vlan": 10,
+          "count": 18
+        },
+        {
+          "ports": "Fa0/19-24",
+          "vlan": 20,
+          "count": 6
+        }
+      ],
+      "trunks": [
+        "Gi0/1 to QRQ-R1",
+        "Gi0/2 to QRQ-SW2"
+      ]
+    },
+    {
+      "device": "QRQ-SW2",
+      "ranges": [
+        {
+          "ports": "Fa0/1-2",
+          "vlan": 20,
+          "count": 2
+        },
+        {
+          "ports": "Fa0/3-24",
+          "vlan": 999,
+          "count": 22
+        }
+      ],
+      "trunks": [
+        "Gi0/1 to QRQ-SW1"
+      ]
+    },
+    {
+      "device": "MHL-SW1",
+      "ranges": [
+        {
+          "ports": "Fa0/1-13",
+          "vlan": 10,
+          "count": 13
+        },
+        {
+          "ports": "Fa0/14-20",
+          "vlan": 20,
+          "count": 7
+        },
+        {
+          "ports": "Fa0/21-24",
+          "vlan": 999,
+          "count": 4
+        }
+      ],
+      "trunks": [
+        "Gi0/1 to MHL-R1"
+      ]
+    },
+    {
+      "device": "MHY-SW1",
+      "ranges": [
+        {
+          "ports": "Fa0/1-9",
+          "vlan": 10,
+          "count": 9
+        },
+        {
+          "ports": "Fa0/10-14",
+          "vlan": 20,
+          "count": 5
+        },
+        {
+          "ports": "Fa0/15-24",
+          "vlan": 999,
+          "count": 10
+        }
+      ],
+      "trunks": [
+        "Gi0/1 to MHY-R1"
+      ]
+    }
+  ]
+}

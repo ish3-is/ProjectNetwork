@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.qa/
+.taste-skill/
+.env*
+!.env.example
+*.pkt
+*.db
+*.sqlite*
+*.log
+*.zip

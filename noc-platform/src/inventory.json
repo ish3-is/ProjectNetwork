@@ -1,0 +1,845 @@
+{
+  "assets": [
+    {
+      "name": "FAR-R1",
+      "site": "FAR",
+      "model": "2911",
+      "type": "Router",
+      "ip": "10.20.10.73",
+      "mgmt": "Gi0/0.99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "FAR-EDGE",
+      "site": "FAR",
+      "model": "2911",
+      "type": "Router",
+      "ip": "10.20.255.14",
+      "mgmt": "GigabitEthernet0/0",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "QRQ-R1",
+      "site": "QRQ",
+      "model": "2911",
+      "type": "Router",
+      "ip": "10.20.20.49",
+      "mgmt": "Gi0/0.99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "MHL-R1",
+      "site": "MHL",
+      "model": "2911",
+      "type": "Router",
+      "ip": "10.20.30.33",
+      "mgmt": "Gi0/0.99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "MHY-R1",
+      "site": "MHY",
+      "model": "2911",
+      "type": "Router",
+      "ip": "10.20.40.25",
+      "mgmt": "Gi0/0.99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "ISP-R1",
+      "site": "EXT",
+      "model": "2911",
+      "type": "Router",
+      "ip": "203.0.113.1",
+      "mgmt": "GigabitEthernet0/0",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "FAR-SW1",
+      "site": "FAR",
+      "model": "2960-24TT",
+      "type": "Switch",
+      "ip": "10.20.10.75",
+      "mgmt": "Vlan99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "FAR-SW2",
+      "site": "FAR",
+      "model": "2960-24TT",
+      "type": "Switch",
+      "ip": "10.20.10.76",
+      "mgmt": "Vlan99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "QRQ-SW1",
+      "site": "QRQ",
+      "model": "2960-24TT",
+      "type": "Switch",
+      "ip": "10.20.20.50",
+      "mgmt": "Vlan99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "QRQ-SW2",
+      "site": "QRQ",
+      "model": "2960-24TT",
+      "type": "Switch",
+      "ip": "10.20.20.51",
+      "mgmt": "Vlan99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "MHL-SW1",
+      "site": "MHL",
+      "model": "2960-24TT",
+      "type": "Switch",
+      "ip": "10.20.30.34",
+      "mgmt": "Vlan99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "MHY-SW1",
+      "site": "MHY",
+      "model": "2960-24TT",
+      "type": "Switch",
+      "ip": "10.20.40.26",
+      "mgmt": "Vlan99",
+      "tags": "Cisco",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "SRV-NET",
+      "site": "FAR",
+      "model": "Server-PT",
+      "type": "Server",
+      "ip": "10.20.10.66",
+      "mgmt": "Fa0",
+      "tags": "DHCP, DNS, NTP, Syslog",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "SRV-PORTAL",
+      "site": "FAR",
+      "model": "Server-PT",
+      "type": "Server",
+      "ip": "10.20.10.67",
+      "mgmt": "Fa0",
+      "tags": "HTTP, HTTPS",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "SRV-FIN",
+      "site": "FAR",
+      "model": "Server-PT",
+      "type": "Server",
+      "ip": "10.20.10.68",
+      "mgmt": "Fa0",
+      "tags": "HTTPS",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "SRV-EXT",
+      "site": "EXT",
+      "model": "Server-PT",
+      "type": "Server",
+      "ip": "198.51.100.10",
+      "mgmt": "Fa0",
+      "tags": "HTTP, HTTPS",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "FAR-OPS-PC",
+      "site": "FAR",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.10.2",
+      "mgmt": "Fa0",
+      "tags": "DHCP · SIM",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "FAR-FIN-PC",
+      "site": "FAR",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.10.34",
+      "mgmt": "Fa0",
+      "tags": "DHCP · SIM",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "QRQ-OPS-PC",
+      "site": "QRQ",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.20.2",
+      "mgmt": "Fa0",
+      "tags": "DHCP · SIM",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "QRQ-FIN-PC",
+      "site": "QRQ",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.20.34",
+      "mgmt": "Fa0",
+      "tags": "DHCP · SIM",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "MHL-OPS-PC",
+      "site": "MHL",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.30.2",
+      "mgmt": "Fa0",
+      "tags": "DHCP · SIM",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "MHL-FIN-PC",
+      "site": "MHL",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.30.18",
+      "mgmt": "Fa0",
+      "tags": "DHCP · SIM",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "MHY-OPS-PC",
+      "site": "MHY",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.40.2",
+      "mgmt": "Fa0",
+      "tags": "DHCP · SIM",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "MHY-FIN-PC",
+      "site": "MHY",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.40.18",
+      "mgmt": "Fa0",
+      "tags": "DHCP · SIM",
+      "vendor": "Cisco",
+      "notes": ""
+    },
+    {
+      "name": "ADMIN-PC",
+      "site": "FAR",
+      "model": "PC-PT",
+      "type": "Client",
+      "ip": "10.20.10.74",
+      "mgmt": "Fa0",
+      "tags": "SSH client",
+      "vendor": "Cisco",
+      "notes": ""
+    }
+  ],
+  "links": [
+    {
+      "a": "FAR-R1",
+      "a_if": "GigabitEthernet0/0",
+      "b": "FAR-SW1",
+      "b_if": "GigabitEthernet0/1",
+      "cable": "Copper straight-through",
+      "purpose": "FAR VLAN trunk",
+      "allowed_vlans": [
+        10,
+        20,
+        50,
+        99,
+        900
+      ],
+      "native_vlan": 900
+    },
+    {
+      "a": "FAR-SW1",
+      "a_if": "GigabitEthernet0/2",
+      "b": "FAR-SW2",
+      "b_if": "GigabitEthernet0/1",
+      "cable": "Copper crossover or Auto",
+      "purpose": "FAR switch trunk",
+      "allowed_vlans": [
+        10,
+        20,
+        99,
+        900
+      ],
+      "native_vlan": 900
+    },
+    {
+      "a": "QRQ-R1",
+      "a_if": "GigabitEthernet0/0",
+      "b": "QRQ-SW1",
+      "b_if": "GigabitEthernet0/1",
+      "cable": "Copper straight-through",
+      "purpose": "QRQ VLAN trunk",
+      "allowed_vlans": [
+        10,
+        20,
+        99,
+        900
+      ],
+      "native_vlan": 900
+    },
+    {
+      "a": "QRQ-SW1",
+      "a_if": "GigabitEthernet0/2",
+      "b": "QRQ-SW2",
+      "b_if": "GigabitEthernet0/1",
+      "cable": "Copper crossover or Auto",
+      "purpose": "QRQ switch trunk",
+      "allowed_vlans": [
+        20,
+        99,
+        900
+      ],
+      "native_vlan": 900
+    },
+    {
+      "a": "MHL-R1",
+      "a_if": "GigabitEthernet0/0",
+      "b": "MHL-SW1",
+      "b_if": "GigabitEthernet0/1",
+      "cable": "Copper straight-through",
+      "purpose": "MHL VLAN trunk",
+      "allowed_vlans": [
+        10,
+        20,
+        99,
+        900
+      ],
+      "native_vlan": 900
+    },
+    {
+      "a": "MHY-R1",
+      "a_if": "GigabitEthernet0/0",
+      "b": "MHY-SW1",
+      "b_if": "GigabitEthernet0/1",
+      "cable": "Copper straight-through",
+      "purpose": "MHY VLAN trunk",
+      "allowed_vlans": [
+        10,
+        20,
+        99,
+        900
+      ],
+      "native_vlan": 900
+    },
+    {
+      "a": "FAR-R1",
+      "a_if": "Serial0/2/0",
+      "b": "QRQ-R1",
+      "b_if": "Serial0/0/0",
+      "cable": "Serial V.35; FAR DTE, QRQ DCE 2000000",
+      "purpose": "10.20.255.0/30"
+    },
+    {
+      "a": "FAR-R1",
+      "a_if": "Serial0/2/1",
+      "b": "MHL-R1",
+      "b_if": "Serial0/0/0",
+      "cable": "Serial V.35; FAR DTE, MHL DCE 2000000",
+      "purpose": "10.20.255.4/30"
+    },
+    {
+      "a": "FAR-R1",
+      "a_if": "Serial0/3/0",
+      "b": "MHY-R1",
+      "b_if": "Serial0/1/0",
+      "cable": "Serial V.35; FAR DTE, MHY DCE 2000000",
+      "purpose": "10.20.255.8/30"
+    },
+    {
+      "a": "FAR-R1",
+      "a_if": "GigabitEthernet0/1",
+      "b": "FAR-EDGE",
+      "b_if": "GigabitEthernet0/0",
+      "cable": "Copper crossover or Auto",
+      "purpose": "10.20.255.12/30"
+    },
+    {
+      "a": "FAR-EDGE",
+      "a_if": "GigabitEthernet0/1",
+      "b": "ISP-R1",
+      "b_if": "GigabitEthernet0/0",
+      "cable": "Copper crossover or Auto",
+      "purpose": "203.0.113.0/30"
+    },
+    {
+      "a": "ISP-R1",
+      "a_if": "GigabitEthernet0/1",
+      "b": "SRV-EXT",
+      "b_if": "FastEthernet0",
+      "cable": "Copper crossover or Auto",
+      "purpose": "198.51.100.0/24"
+    },
+    {
+      "a": "FAR-SW1",
+      "a_if": "FastEthernet0/21",
+      "b": "SRV-NET",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 50",
+      "access_vlan": 50
+    },
+    {
+      "a": "FAR-SW1",
+      "a_if": "FastEthernet0/22",
+      "b": "SRV-PORTAL",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 50",
+      "access_vlan": 50
+    },
+    {
+      "a": "FAR-SW1",
+      "a_if": "FastEthernet0/23",
+      "b": "SRV-FIN",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 50",
+      "access_vlan": 50
+    },
+    {
+      "a": "FAR-SW1",
+      "a_if": "FastEthernet0/24",
+      "b": "ADMIN-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 99",
+      "access_vlan": 99
+    },
+    {
+      "a": "FAR-SW1",
+      "a_if": "FastEthernet0/1",
+      "b": "FAR-OPS-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 10 representative",
+      "access_vlan": 10
+    },
+    {
+      "a": "FAR-SW1",
+      "a_if": "FastEthernet0/11",
+      "b": "FAR-FIN-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 20 representative",
+      "access_vlan": 20
+    },
+    {
+      "a": "QRQ-SW1",
+      "a_if": "FastEthernet0/1",
+      "b": "QRQ-OPS-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 10 representative",
+      "access_vlan": 10
+    },
+    {
+      "a": "QRQ-SW1",
+      "a_if": "FastEthernet0/19",
+      "b": "QRQ-FIN-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 20 representative",
+      "access_vlan": 20
+    },
+    {
+      "a": "MHL-SW1",
+      "a_if": "FastEthernet0/1",
+      "b": "MHL-OPS-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 10 representative",
+      "access_vlan": 10
+    },
+    {
+      "a": "MHL-SW1",
+      "a_if": "FastEthernet0/14",
+      "b": "MHL-FIN-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 20 representative",
+      "access_vlan": 20
+    },
+    {
+      "a": "MHY-SW1",
+      "a_if": "FastEthernet0/1",
+      "b": "MHY-OPS-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 10 representative",
+      "access_vlan": 10
+    },
+    {
+      "a": "MHY-SW1",
+      "a_if": "FastEthernet0/10",
+      "b": "MHY-FIN-PC",
+      "b_if": "FastEthernet0",
+      "cable": "Copper straight-through",
+      "purpose": "VLAN 20 representative",
+      "access_vlan": 20
+    }
+  ],
+  "subnets": [
+    {
+      "site": "FAR",
+      "vlan": 10,
+      "cidr": "10.20.10.0/27",
+      "gateway": "10.20.10.1"
+    },
+    {
+      "site": "FAR",
+      "vlan": 20,
+      "cidr": "10.20.10.32/27",
+      "gateway": "10.20.10.33"
+    },
+    {
+      "site": "FAR",
+      "vlan": 50,
+      "cidr": "10.20.10.64/29",
+      "gateway": "10.20.10.65"
+    },
+    {
+      "site": "FAR",
+      "vlan": 99,
+      "cidr": "10.20.10.72/29",
+      "gateway": "10.20.10.73"
+    },
+    {
+      "site": "QRQ",
+      "vlan": 10,
+      "cidr": "10.20.20.0/27",
+      "gateway": "10.20.20.1"
+    },
+    {
+      "site": "QRQ",
+      "vlan": 20,
+      "cidr": "10.20.20.32/28",
+      "gateway": "10.20.20.33"
+    },
+    {
+      "site": "QRQ",
+      "vlan": 99,
+      "cidr": "10.20.20.48/29",
+      "gateway": "10.20.20.49"
+    },
+    {
+      "site": "MHL",
+      "vlan": 10,
+      "cidr": "10.20.30.0/28",
+      "gateway": "10.20.30.1"
+    },
+    {
+      "site": "MHL",
+      "vlan": 20,
+      "cidr": "10.20.30.16/28",
+      "gateway": "10.20.30.17"
+    },
+    {
+      "site": "MHL",
+      "vlan": 99,
+      "cidr": "10.20.30.32/29",
+      "gateway": "10.20.30.33"
+    },
+    {
+      "site": "MHY",
+      "vlan": 10,
+      "cidr": "10.20.40.0/28",
+      "gateway": "10.20.40.1"
+    },
+    {
+      "site": "MHY",
+      "vlan": 20,
+      "cidr": "10.20.40.16/29",
+      "gateway": "10.20.40.17"
+    },
+    {
+      "site": "MHY",
+      "vlan": 99,
+      "cidr": "10.20.40.24/29",
+      "gateway": "10.20.40.25"
+    }
+  ],
+  "wan": [
+    {
+      "a": "FAR-R1",
+      "b": "QRQ-R1",
+      "cidr": "10.20.255.0/30"
+    },
+    {
+      "a": "FAR-R1",
+      "b": "MHL-R1",
+      "cidr": "10.20.255.4/30"
+    },
+    {
+      "a": "FAR-R1",
+      "b": "MHY-R1",
+      "cidr": "10.20.255.8/30"
+    },
+    {
+      "a": "FAR-R1",
+      "b": "FAR-EDGE",
+      "cidr": "10.20.255.12/30"
+    },
+    {
+      "a": "FAR-EDGE",
+      "b": "ISP-R1",
+      "cidr": "203.0.113.0/30"
+    }
+  ],
+  "router_interfaces": [
+    {
+      "device": "FAR-R1",
+      "interface": "GigabitEthernet0/0",
+      "purpose": "802.1Q trunk to FAR-SW1"
+    },
+    {
+      "device": "FAR-R1",
+      "interface": "GigabitEthernet0/1",
+      "address": "10.20.255.13/30",
+      "purpose": "FAR-EDGE transit"
+    },
+    {
+      "device": "FAR-R1",
+      "interface": "Serial0/2/0",
+      "address": "10.20.255.1/30",
+      "purpose": "QRQ WAN; DTE confirmed"
+    },
+    {
+      "device": "FAR-R1",
+      "interface": "Serial0/2/1",
+      "address": "10.20.255.5/30",
+      "purpose": "MHL WAN; DTE confirmed in Packet Tracer CLI"
+    },
+    {
+      "device": "FAR-R1",
+      "interface": "Serial0/3/0",
+      "address": "10.20.255.9/30",
+      "purpose": "MHY WAN; DTE confirmed"
+    },
+    {
+      "device": "FAR-R1",
+      "interface": "Serial0/3/1",
+      "purpose": "RESERVED future branch; shutdown"
+    },
+    {
+      "device": "FAR-R1",
+      "interface": "GigabitEthernet0/2",
+      "purpose": "RESERVED future expansion; shutdown"
+    },
+    {
+      "device": "FAR-EDGE",
+      "interface": "GigabitEthernet0/0",
+      "address": "10.20.255.14/30",
+      "purpose": "FAR-R1 transit"
+    },
+    {
+      "device": "FAR-EDGE",
+      "interface": "GigabitEthernet0/1",
+      "address": "203.0.113.2/30",
+      "purpose": "ISP transit"
+    },
+    {
+      "device": "FAR-EDGE",
+      "interface": "GigabitEthernet0/2",
+      "purpose": "RESERVED future expansion; shutdown"
+    },
+    {
+      "device": "QRQ-R1",
+      "interface": "GigabitEthernet0/0",
+      "purpose": "802.1Q trunk to QRQ-SW1"
+    },
+    {
+      "device": "QRQ-R1",
+      "interface": "Serial0/0/0",
+      "address": "10.20.255.2/30",
+      "purpose": "FAR WAN; DCE confirmed; existing clock 2000000"
+    },
+    {
+      "device": "QRQ-R1",
+      "interface": "Serial0/0/1",
+      "purpose": "RESERVED future WAN; shutdown"
+    },
+    {
+      "device": "QRQ-R1",
+      "interface": "GigabitEthernet0/1",
+      "purpose": "RESERVED future LAN; shutdown"
+    },
+    {
+      "device": "QRQ-R1",
+      "interface": "GigabitEthernet0/2",
+      "purpose": "RESERVED future LAN; shutdown"
+    },
+    {
+      "device": "MHL-R1",
+      "interface": "GigabitEthernet0/0",
+      "purpose": "802.1Q trunk to MHL-SW1"
+    },
+    {
+      "device": "MHL-R1",
+      "interface": "Serial0/0/0",
+      "address": "10.20.255.6/30",
+      "purpose": "FAR WAN; DCE confirmed; existing clock 2000000"
+    },
+    {
+      "device": "MHL-R1",
+      "interface": "Serial0/0/1",
+      "purpose": "RESERVED future WAN; shutdown"
+    },
+    {
+      "device": "MHL-R1",
+      "interface": "GigabitEthernet0/1",
+      "purpose": "RESERVED future LAN; shutdown"
+    },
+    {
+      "device": "MHL-R1",
+      "interface": "GigabitEthernet0/2",
+      "purpose": "RESERVED future LAN; shutdown"
+    },
+    {
+      "device": "MHY-R1",
+      "interface": "GigabitEthernet0/0",
+      "purpose": "802.1Q trunk to MHY-SW1"
+    },
+    {
+      "device": "MHY-R1",
+      "interface": "Serial0/1/0",
+      "address": "10.20.255.10/30",
+      "purpose": "FAR WAN; DCE confirmed; existing clock 2000000"
+    },
+    {
+      "device": "MHY-R1",
+      "interface": "Serial0/1/1",
+      "purpose": "RESERVED future WAN; shutdown"
+    },
+    {
+      "device": "MHY-R1",
+      "interface": "GigabitEthernet0/1",
+      "purpose": "RESERVED future LAN; shutdown"
+    },
+    {
+      "device": "MHY-R1",
+      "interface": "GigabitEthernet0/2",
+      "purpose": "RESERVED future LAN; shutdown"
+    },
+    {
+      "device": "ISP-R1",
+      "interface": "GigabitEthernet0/0",
+      "address": "203.0.113.1/30",
+      "purpose": "FAR-EDGE transit"
+    },
+    {
+      "device": "ISP-R1",
+      "interface": "GigabitEthernet0/1",
+      "address": "198.51.100.1/24",
+      "purpose": "external server LAN"
+    },
+    {
+      "device": "ISP-R1",
+      "interface": "GigabitEthernet0/2",
+      "purpose": "RESERVED future expansion; shutdown"
+    }
+  ],
+  "dhcp_pools": [
+    {
+      "name": "FAR-OPS",
+      "network": "10.20.10.0/27",
+      "gateway": "10.20.10.1",
+      "start": "10.20.10.2",
+      "max_users": 23
+    },
+    {
+      "name": "FAR-FIN",
+      "network": "10.20.10.32/27",
+      "gateway": "10.20.10.33",
+      "start": "10.20.10.34",
+      "max_users": 14
+    },
+    {
+      "name": "QRQ-OPS",
+      "network": "10.20.20.0/27",
+      "gateway": "10.20.20.1",
+      "start": "10.20.20.2",
+      "max_users": 18
+    },
+    {
+      "name": "QRQ-FIN",
+      "network": "10.20.20.32/28",
+      "gateway": "10.20.20.33",
+      "start": "10.20.20.34",
+      "max_users": 8
+    },
+    {
+      "name": "MHL-OPS",
+      "network": "10.20.30.0/28",
+      "gateway": "10.20.30.1",
+      "start": "10.20.30.2",
+      "max_users": 13
+    },
+    {
+      "name": "MHL-FIN",
+      "network": "10.20.30.16/28",
+      "gateway": "10.20.30.17",
+      "start": "10.20.30.18",
+      "max_users": 7
+    },
+    {
+      "name": "MHY-OPS",
+      "network": "10.20.40.0/28",
+      "gateway": "10.20.40.1",
+      "start": "10.20.40.2",
+      "max_users": 9
+    },
+    {
+      "name": "MHY-FIN",
+      "network": "10.20.40.16/29",
+      "gateway": "10.20.40.17",
+      "start": "10.20.40.18",
+      "max_users": 5
+    }
+  ]
+}

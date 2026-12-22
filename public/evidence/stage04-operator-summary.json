@@ -1,0 +1,5 @@
+{
+  "disclosure": "Public editorial summary; not raw command output",
+  "scope": "Historical laboratory only; final model not accepted",
+  "summary": "Service preparation only. Final DHCP/DNS/HTTPS end-to-end acceptance is NOT TESTED in the public evidence set."
+}
