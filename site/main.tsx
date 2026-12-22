@@ -1019,7 +1019,7 @@ function App() {
         </a>
         <p>
           {t(
-            "v1.0.0 release candidate · Training laboratory · Simulated NOC|مرشح إصدار v1.0.0 · مختبر تدريبي · NOC محاكاة",
+            "v1.0.0 · Training laboratory · Simulated NOC|v1.0.0 · مختبر تدريبي · NOC محاكاة",
           )}
         </p>
         <a

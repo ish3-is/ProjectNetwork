@@ -41,7 +41,7 @@ const para = (s, ar) => `<p>${e(text(s, ar))}</p>`;
 const table = (heads, rows, ar) =>
   `<div class="table-wrap"><table><thead><tr>${heads.map((h) => `<th>${e(text(h, ar))}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td><bdi>${e(text(String(c), ar))}</bdi></td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 const section = (title, body, ar, id = "") =>
-  `<section class="page" ${id ? `id="${id}"` : ""}><div class="mast">NEXUS <span>v1.0.0 · ${ar ? "نسخة عامة / مرشح إصدار" : "Public release candidate"}</span></div><h1>${e(text(title, ar))}</h1>${body}<footer>NEXUS · ${ar ? "مختبر تدريبي مستقل · لا اعتماد إنتاجي" : "Independent training laboratory · No production acceptance"}</footer></section>`;
+  `<section class="page" ${id ? `id="${id}"` : ""}><div class="mast">NEXUS <span>v1.0.0 · ${ar ? "نسخة عامة" : "Public release"}</span></div><h1>${e(text(title, ar))}</h1>${body}<footer>NEXUS · ${ar ? "مختبر تدريبي مستقل · لا اعتماد إنتاجي" : "Independent training laboratory · No production acceptance"}</footer></section>`;
 function write(name, title, render, deck = false) {
   const body = [false, true]
     .map(
@@ -299,7 +299,7 @@ write(
     section(
       "Public release security review|مراجعة أمن الإصدار العام",
       para(
-        "Release boundary: only this isolated repository and its built public assets. Source originals are preserved. Publishing is blocked until the owner approves the exact reviewed manifest. A passing secret scan is not a guarantee.|حدود الإصدار: المستودع المعزول وأصوله العامة المبنية فقط. حُفظت الأصول. النشر متوقف حتى يعتمد المالك قائمة الملفات المراجَعة. اجتياز فحص الأسرار ليس ضماناً.",
+        "Release boundary: only this isolated repository and its built public assets. Source originals are preserved. The owner approved public publication. Final deployed acceptance is recorded in the repository's POST-DEPLOYMENT report. A passing secret scan is not a guarantee.|حدود الإصدار: المستودع المعزول وأصوله العامة المبنية فقط. حُفظت الأصول. اعتمد المالك النشر العام. تُوثق نتائج الموقع المنشور في تقرير POST-DEPLOYMENT بالمستودع. اجتياز فحص الأسرار ليس ضماناً.",
         ar,
       ) +
         table(["Excluded|المستبعد", "Reason|السبب"], exclusions, ar) +

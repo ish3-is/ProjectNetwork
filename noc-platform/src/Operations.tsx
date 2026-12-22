@@ -601,9 +601,8 @@ export function Incident() {
             cls="primary"
             id="saveIncident"
             disabled={!note.trim() && phase === e.phase}
-            onClick={() => {
-              updateIncident(detail, phase, note);
-              show();
+            onClick={async () => {
+              if (await updateIncident(detail, phase, note)) show();
             }}
           >
             {tr("Save update|حفظ التحديث")}

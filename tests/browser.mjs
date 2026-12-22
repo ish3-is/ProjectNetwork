@@ -169,6 +169,7 @@ try {
   await page.locator("dialog textarea").fill("Review simulated branch tunnel");
   await page.locator("dialog select").selectOption("2");
   await click("saveIncident");
+  await page.locator("dialog").waitFor({ state: "hidden" });
   await page.reload();
   assert.match(await page.locator("tbody").innerText(), /Investigating/);
   await click("lab");

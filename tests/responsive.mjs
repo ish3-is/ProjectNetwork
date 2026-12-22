@@ -9,7 +9,10 @@ const errors = [];
 page.on("pageerror", (e) => errors.push(e.message));
 const results = [];
 try {
-  await page.goto("http://127.0.0.1:4173/ProjectNetwork/noc/");
+  await page.goto(
+    (process.env.NEXUS_TEST_URL || "http://127.0.0.1:4173/ProjectNetwork/") +
+      "noc/",
+  );
   await page.locator("h1").waitFor();
   await page.getByRole("button", { name: "القائمة", exact: true }).click();
   await page.locator("[data-id=topology]").click();

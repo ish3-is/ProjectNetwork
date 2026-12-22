@@ -23,7 +23,7 @@ fs.writeFileSync(
   JSON.stringify(
     {
       version: "1.0.0",
-      status: "candidate-awaiting-publication-approval",
+      status: "owner-approved-public-release",
       files,
     },
     null,

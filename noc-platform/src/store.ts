@@ -340,7 +340,7 @@ export function pause() {
 }
 export function updateIncident(id: string, phase: number, note: string) {
   const time = Date.now();
-  change({
+  return change({
     events: data.events.map((e) =>
       e.id === id
         ? {
