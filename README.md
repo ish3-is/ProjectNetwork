@@ -76,7 +76,7 @@ npm run test:e2e
 
 On Linux, install the test browser with `npx playwright-core install --with-deps chromium`. On Windows the tests use installed Microsoft Edge. `NEXUS_TEST_URL` can target the deployed site for final acceptance. Browser tests use synthetic data and their own browser context.
 
-[GitHub Actions](.github/workflows/pages.yml) checks installation, formatting, types, unit tests, disclosure rules, dependency advisories, Gitleaks and production-browser behavior before deploying `main`. The first push and Pages activation remain owner-gated. No force-push is used. See [publication/update instructions](docs/UPDATING.md).
+[GitHub Actions](.github/workflows/pages.yml) checks installation, formatting, types, unit tests, disclosure rules, dependency advisories, Gitleaks and production-browser behavior before deploying `main`. The reviewed update and official release remain owner-gated. An earlier public snapshot appeared during preparation and failed browser acceptance; see [remote inspection](reports/REMOTE-INSPECTION.md). No force-push is used. See [publication/update instructions](docs/UPDATING.md).
 
 ## Disclosure and ownership
 

@@ -15,7 +15,9 @@
     "security": "node scripts/security.mjs",
     "manifest": "node scripts/manifest.mjs",
     "docs": "node --experimental-strip-types scripts/documents.mjs",
-    "docs:pdf": "node scripts/document-pdfs.mjs"
+    "docs:pdf": "node scripts/document-pdfs.mjs",
+    "test:links": "node tests/links.mjs",
+    "test:responsive": "node tests/responsive.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",

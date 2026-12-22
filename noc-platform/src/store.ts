@@ -394,7 +394,9 @@ export function recordCheck(device: string, action: string) {
 }
 export const HistoricalEvidenceProvider = {
   read: async (file: string) => {
-    const result = await fetch(import.meta.env.BASE_URL + "evidence/" + encodeURIComponent(file));
+    const result = await fetch(
+      import.meta.env.BASE_URL + "evidence/" + encodeURIComponent(file),
+    );
     if (!result.ok) throw Error();
     return redact(await result.text());
   },

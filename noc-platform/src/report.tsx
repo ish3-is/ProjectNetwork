@@ -723,11 +723,25 @@ export function Reports() {
         setPrinting(true);
       }
     });
-  if (printing && s) return <section id="browser-report">
-    <div className="print-controls"><p>{tr("Choose Save as PDF in your browser print dialog. A4, 100% scale, no browser headers; choose the report orientation. No server receives this report.|اختر الحفظ بصيغة PDF في نافذة الطباعة. حجم A4 ومقياس 100٪ ودون ترويسات المتصفح مع اتجاه التقرير. لا يُرسل التقرير إلى خادم.")}</p>
-    <Btn id="print-pdf" onClick={() => window.print()}>{tr("Print / Save PDF|طباعة / حفظ PDF")}</Btn>
-    <Btn id="close-print" onClick={() => setPrinting(false)}>{tr("Back to reports|العودة للتقارير")}</Btn></div>
-    <Print s={s}/></section>;
+  if (printing && s)
+    return (
+      <section id="browser-report">
+        <div className="print-controls">
+          <p>
+            {tr(
+              "Choose Save as PDF in your browser print dialog. A4, 100% scale, no browser headers; choose the report orientation. No server receives this report.|اختر الحفظ بصيغة PDF في نافذة الطباعة. حجم A4 ومقياس 100٪ ودون ترويسات المتصفح مع اتجاه التقرير. لا يُرسل التقرير إلى خادم.",
+            )}
+          </p>
+          <Btn id="print-pdf" onClick={() => window.print()}>
+            {tr("Print / Save PDF|طباعة / حفظ PDF")}
+          </Btn>
+          <Btn id="close-print" onClick={() => setPrinting(false)}>
+            {tr("Back to reports|العودة للتقارير")}
+          </Btn>
+        </div>
+        <Print s={s} />
+      </section>
+    );
   const selection = (
     k: "site" | "device" | "control" | "level" | "session",
     items: string[],

@@ -1,7 +1,77 @@
-
-.public-notice{display:flex;gap:20px;padding:10px 24px;background:var(--raised);font-size:12px;align-items:center;line-height:1.7}.public-notice a{flex-shrink:0;color:var(--fg)}
-:focus-visible{outline:2px solid var(--teal);outline-offset:3px}.print-controls{position:sticky;top:0;background:var(--panel);padding:15px;z-index:20}.print-controls p{margin:0 0 12px}#browser-report{overflow:auto}.public-notice a{min-height:24px}
-@media(max-width:600px){.public-notice{padding:10px 16px;flex-wrap:wrap;gap:2px}.public-notice span{font-size:12px}}
-@page{size:A4;margin:0}
-@page landscape{size:A4 landscape;margin:0}
-@media print{body:has(#browser-report) aside,body:has(#browser-report) header,body:has(#browser-report) .title,body:has(#browser-report) .banner,body:has(#browser-report) .public-notice,.print-controls{display:none!important}body:has(#browser-report) main{margin:0!important;width:100%!important}body:has(#browser-report) .content{padding:0!important}#browser-report{overflow:visible}.sheet{max-width:none!important}.wide .sheet{page:landscape}}
+.public-notice {
+  display: flex;
+  gap: 20px;
+  padding: 10px 24px;
+  background: var(--raised);
+  font-size: 12px;
+  align-items: center;
+  line-height: 1.7;
+}
+.public-notice a {
+  flex-shrink: 0;
+  color: var(--fg);
+}
+:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+.print-controls {
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  padding: 15px;
+  z-index: 20;
+}
+.print-controls p {
+  margin: 0 0 12px;
+}
+#browser-report {
+  overflow: auto;
+}
+.public-notice a {
+  min-height: 24px;
+}
+@media (max-width: 600px) {
+  .public-notice {
+    padding: 10px 16px;
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+  .public-notice span {
+    font-size: 12px;
+  }
+}
+@page {
+  size: A4;
+  margin: 0;
+}
+@page landscape {
+  size: A4 landscape;
+  margin: 0;
+}
+@media print {
+  body:has(#browser-report) aside,
+  body:has(#browser-report) header,
+  body:has(#browser-report) .title,
+  body:has(#browser-report) .banner,
+  body:has(#browser-report) .public-notice,
+  .print-controls {
+    display: none !important;
+  }
+  body:has(#browser-report) main {
+    margin: 0 !important;
+    width: 100% !important;
+  }
+  body:has(#browser-report) .content {
+    padding: 0 !important;
+  }
+  #browser-report {
+    overflow: visible;
+  }
+  .sheet {
+    max-width: none !important;
+  }
+  .wide .sheet {
+    page: landscape;
+  }
+}

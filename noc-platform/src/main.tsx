@@ -438,7 +438,16 @@ function App() {
         </div>
       </aside>
       <main>
-<div className="public-notice"><a href={import.meta.env.BASE_URL}>{tr("Project home|رئيسية المشروع")}</a><span>{tr("SIMULATED · Browser-only demo. No connection to university devices. Use fictional data only.|محاكاة · تجربة داخل المتصفح دون اتصال بأجهزة الجامعة. استخدم بيانات وهمية فقط.")}</span></div>
+        <div className="public-notice">
+          <a href={import.meta.env.BASE_URL}>
+            {tr("Project home|رئيسية المشروع")}
+          </a>
+          <span>
+            {tr(
+              "SIMULATED · Browser-only demo. No connection to university devices. Use fictional data only.|محاكاة · تجربة داخل المتصفح دون اتصال بأجهزة الجامعة. استخدم بيانات وهمية فقط.",
+            )}
+          </span>
+        </div>
         <header>
           <div className="row">
             <Btn
@@ -614,7 +623,10 @@ if (window.printSnapshot) {
     true,
   );
   boot().then(() => {
-    const readHash = () => { const p = location.hash.slice(1); if (nav.some(n => n[0] === p)) go(p); };
+    const readHash = () => {
+      const p = location.hash.slice(1);
+      if (nav.some((n) => n[0] === p)) go(p);
+    };
     readHash();
     window.addEventListener("hashchange", readHash);
     root.render(<App />);

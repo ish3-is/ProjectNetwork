@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "status": "candidate-awaiting-owner-approval",
+  "reviewedAt": "2026-12-22T12:15:28.974Z",
+  "scope": "Isolated public source and locally served production build. No live network or deployed Pages acceptance.",
+  "dependencyAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "gitleaks": {
+    "version": "8.30.1",
+    "findings": 0,
+    "scope": "Directory scan with dependency/local QA exclusions plus observed Git history through 36d1f0b",
+    "historyFindings": 0
+  },
+  "unitTests": {
+    "pass": 30,
+    "fail": 0
+  },
+  "browser": {
+    "checks": [
+      "Portfolio language/theme persistence, topology, growth, access policy and presentation",
+      "Portfolio document, PDF, image and internal entry links return 200",
+      "Portfolio RTL/LTR and light/dark at 1440, 768 and 390 pixels",
+      "All 18 NOC views and fragment-route reload",
+      "VPN fault, affected topology, incident update, persistence and recovery",
+      "Arabic/English JSON-XLSX row parity and browser PDF print flow",
+      "XLSX/CSV import, invalid-file rejection, duplicate prevention, correction and persistence",
+      "Demo reset clears user changes and report history",
+      "NOC overview RTL/LTR and light/dark at 1440, 768 and 390 pixels",
+      "No browser console errors, HTTP failures or off-origin runtime requests"
+    ],
+    "consoleErrors": [],
+    "httpFailures": [],
+    "requestCount": 280,
+    "runtimeNetwork": "Only the served project origin"
+  },
+  "responsive": {
+    "combinations": 72,
+    "overflow": 0,
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "themes": [
+      "dark",
+      "light"
+    ],
+    "width": 390
+  },
+  "pdf": {
+    "files": 8,
+    "pages": 50,
+    "findings": [],
+    "activeObjects": 0,
+    "attachments": 0
+  },
+  "preservation": {
+    "originalFilesCompared": 81,
+    "changed": 0
+  },
+  "publication": {
+    "candidatePush": "NOT RUN; awaiting owner approval",
+    "candidateGithubActions": "NOT RUN",
+    "observedRemoteCommit": "36d1f0b9d1d87a64d8bbfa89757c92eec7eb9e1d",
+    "existingWorkflow": "FAILED at lint; built-in Pages deployment succeeded but site acceptance failed",
+    "existingSite": {
+      "observedAt": "2026-12-22T12:12:37.407Z",
+      "url": "https://ish3-is.github.io/ProjectNetwork/",
+      "status": 200,
+      "title": "NEXUS — Network Engineering",
+      "headings": [],
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "httpFailures": [
+        {
+          "url": "https://ish3-is.github.io/site/main.tsx",
+          "status": 404
+        },
+        {
+          "url": "https://ish3-is.github.io/n.svg",
+          "status": 404
+        }
+      ],
+      "acceptance": "FAILED"
+    },
+    "officialRelease": "NOT CREATED"
+  },
+  "limitations": [
+    "Software validation is not network acceptance.",
+    "PDF export uses the browser Save as PDF dialog.",
+    "User management is a local record-management demo, not authentication.",
+    "PRTG and live device collectors are not connected.",
+    "Secret scanning is not a guarantee."
+  ]
+}

@@ -30,12 +30,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npm run build
+      - run: npm run test:links
       - run: npx playwright-core install --with-deps chromium
       - name: Browser acceptance on the production build
         run: |
           npm run preview > /tmp/nexus-preview.log 2>&1 &
           node scripts/wait-preview.mjs
           npm run test:e2e
+          npm run test:responsive
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

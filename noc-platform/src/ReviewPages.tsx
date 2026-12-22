@@ -171,8 +171,15 @@ export function Requirements() {
                 key={n}
                 target="_blank"
                 rel="noreferrer"
-                href={import.meta.env.BASE_URL + "docs/engineering.html#requirements"}
-                title={tr("Public requirement summary|ملخص المتطلبات العام") + " " + n}
+                href={
+                  import.meta.env.BASE_URL +
+                  "docs/engineering.html#requirements"
+                }
+                title={
+                  tr("Public requirement summary|ملخص المتطلبات العام") +
+                  " " +
+                  n
+                }
               >
                 {n}
               </a>
@@ -206,12 +213,15 @@ export function Requirements() {
                   </div>
                   <div className="stack">
                     <a
-                      href={import.meta.env.BASE_URL + "docs/engineering.html#requirements"}
+                      href={
+                        import.meta.env.BASE_URL +
+                        "docs/engineering.html#requirements"
+                      }
                       target="_blank"
                       rel="noreferrer"
                     >
-                      {tr("Public requirement summary|ملخص المتطلبات العام")} {r.page} ·{" "}
-                      {r.related || tr(localId(r.id))}
+                      {tr("Public requirement summary|ملخص المتطلبات العام")}{" "}
+                      {r.page} · {r.related || tr(localId(r.id))}
                     </a>
                     <Refs refs={r.refs} />
                   </div>
